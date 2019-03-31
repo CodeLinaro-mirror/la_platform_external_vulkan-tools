@@ -1,0 +1,17 @@
+name: "vulkan-tools"
+description:
+    "Vulkan Utilities and Tools"
+
+third_party {
+  url {
+    type: HOMEPAGE
+    value: "https://github.com/KhronosGroup/Vulkan-Tools"
+  }
+  url {
+    type: GIT
+    value: "https://github.com/KhronosGroup/Vulkan-Tools"
+  }
+  version: "v1.1.102"
+  last_upgrade_date { year: 2019 month: 3 day: 30 }
+  license_type: NOTICE
+}
